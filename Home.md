@@ -9,7 +9,7 @@ Fixer: Responsável por informar ao Cliente se aceita ou não o serviço e caso 
 
 ## Fluxo de Atividades
 
-
+![](https://github.com/TsunekiR/MackConsertos/blob/master/Fluxo%20de%20atividades.png)
 
 ## Integrantes
 
