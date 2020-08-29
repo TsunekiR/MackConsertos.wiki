@@ -2,6 +2,11 @@
 
 Mack consertos é um software onde alguém pede ajuda para outro alguém para consertar algo mediante pagamento e tem urgência em ser atendido.
 
+## Cenário de Negócio
+
+Cliente: Responsável por submeter pedidos de consertos e responsável pelo pagamento dos serviços do Fixer.
+Fixer: Responsável por informar ao Cliente se aceita ou não o serviço e caso aceitá-lo é o responsável concluir o pedido.
+
 ## Integrantes
 
 ### Roberto Tsuneki
