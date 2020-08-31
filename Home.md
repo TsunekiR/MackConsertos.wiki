@@ -15,7 +15,7 @@ MackConsertos é uma plataforma feita para facilitar e agilizar o processo de co
 -Contato direto entre cliente e profissional através de uma plataforma de chat.<br>
 -Possibilidade de avaliar o profissional apos o serviço e de ver suas avaliações anteriores
 .<br>
--
+
 
 ## Fluxo de Atividades
 
