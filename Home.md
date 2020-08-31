@@ -9,7 +9,7 @@ Mack consertos é um software onde alguém pede ajuda para outro alguém para co
 ### Vantagens
 
 <b>Cliente</b>: Responsável por submeter pedidos de consertos e responsável pelo pagamento dos serviços do Fixer.<br>
-Fixer: Responsável por informar ao Cliente se aceita ou não o serviço e caso aceitá-lo é o responsável concluir o pedido.
+<b>Fixer</b>: Responsável por informar ao Cliente se aceita ou não o serviço e caso aceitá-lo é o responsável concluir o pedido.
 
 ## Fluxo de Atividades
 
