@@ -12,7 +12,7 @@ MackConsertos é uma plataforma feita para facilitar e agilizar o processo de co
 
 ### Vantagens
 
-Contato direto entre cliente e profissional através de uma plataforma de chat.<br>
+-Contato direto entre cliente e profissional através de uma plataforma de chat.<br>
 
 
 ## Fluxo de Atividades
