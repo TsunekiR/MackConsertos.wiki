@@ -19,10 +19,10 @@ MackConsertos é uma plataforma feita para facilitar e agilizar o processo de co
 
 ## Fluxo de Atividades
 
-<b>Solicitação de serviço</b>
+<b>Solicitação de serviço</b><br>
 ![](https://github.com/TsunekiR/MackConsertos/blob/master/Solicitar%20servico.png)
 
-<b>Cadastro</b>
+<b>Cadastro</b><br>
 ![](https://github.com/TsunekiR/MackConsertos/blob/master/Realizar%20cadastro.png)
 
 ## Integrantes
