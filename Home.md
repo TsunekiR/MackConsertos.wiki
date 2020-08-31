@@ -6,9 +6,9 @@ Mack consertos é um software onde alguém pede ajuda para outro alguém para co
 
 ### Concorrentes
 
-FixApp
-GetNinjas
-ChamaWill
+-FixApp <br>
+-GetNinjas <br>
+-ChamaWill <br>
 
 ### Vantagens
 
