@@ -12,8 +12,7 @@ MackConsertos é uma plataforma feita para facilitar e agilizar o processo de co
 
 ### Vantagens
 
-<b>Cliente</b>: Responsável por submeter pedidos de consertos e responsável pelo pagamento dos serviços do Fixer.<br>
-<b>Profissional</b>: Responsável por informar ao Cliente se aceita ou não o serviço e caso aceitá-lo é o responsável concluir o pedido.
+-Contato direto entre cliente e profissional atravez de uma plataforma de chat.
 
 ## Fluxo de Atividades
 
