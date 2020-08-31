@@ -1,6 +1,6 @@
 # Mack Consertos
 
-Mack consertos é um software onde alguém pede ajuda para outro alguém para consertar algo mediante pagamento e tem urgência em ser atendido.
+MackConsertos é uma plataforma feita para facilitar e agilizar o processo de contratar alguém para realizar uma manutenção em sua residência através do contato direto entre cliente e profissional.
 
 ## Cenário de Negócio
 
