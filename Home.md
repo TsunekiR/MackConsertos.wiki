@@ -23,6 +23,7 @@ MackConsertos é uma plataforma feita para facilitar e agilizar o processo de co
 ![](https://github.com/TsunekiR/MackConsertos/blob/master/Solicitar%20servico.png)
 
 <b>Cadastro</b>
+
 ![](https://github.com/TsunekiR/MackConsertos/blob/master/Realizar%20cadastro.png)
 
 ## Integrantes
