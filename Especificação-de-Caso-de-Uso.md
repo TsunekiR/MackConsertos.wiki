@@ -30,12 +30,12 @@
 | Fluxo principal: | 1. Pesquisar o serviço a ser solicitado. <br><br> 2. Escolher o contratado para o serviço. <br><br> 3. Clicar em contratar. <BR><BR> 4. Sistema notifica que foi enviado uma notificação para o contratado. <BR><BR> 5. Sistema notifica que o serviço foi aceito. <BR><BR> 6. O serviço é realizado pelo contratado. <BR><BR> 7. Realizar pagamento. 8. Fim do Caso de Uso. |
 | Fluxo secundário | <b> Passo 2: Ator não encontra o serviço desejado.</b> <BR><BR> 1. Sistema notifica que não foram encontrados serviços deste tipo. <BR><BR> 2. Fim do Caso de Uso <BR><BR> <b> Passo 5: Contratado não aceita o serviço. </b><BR><BR> 1. Sistema notifica que o serviço não foi aceito <BR><BR> 2. Fim do Caso De Uso. <BR><BR> <b> Passo 6: O contratado não realiza o serviço. </b><BR><BR> 1. Registrar uma queixa <BR><BR> 2. Sistema avalia a queixa para possivel indenização. <BR><BR> 3. Fim do Caso de Uso.
 
-## 3. Aceitar um serviço.
+## 4. Verificar propostas de serviço.
 
 | Objetivo: | Este caso de uso tem como finalidade possibilitar a realização de um serviço. |
 | --------- | :-: |
 | Requisitos: | Ser cadastrado na plataforma como Contratado|
 | Atores: | Contratado |
-| Pré-condições: | Estar na página inicial da plataforma |
-| Fluxo principal: | 1. Sistema notifica que foi solicitado um serviço. <br><br> 2. Aceitar o serviço. <br><br> 3. Realizar o serviço. <BR><BR> 4. Sistema notifica que foi realizado o pagamento. <BR><BR> 5. Fim do Caso de Uso. |
+| Pré-condições: | Estar na página de contratado da plataforma |
+| Fluxo principal: | 1. Verificar serviços disponiveis. <br><br> 2. Aceitar o serviço. <br><br> 3. Realizar o serviço. <BR><BR> 4. Sistema notifica que foi realizado o pagamento. <BR><BR> 5. Fim do Caso de Uso. |
 | Fluxo secundário | <b> Passo 2: Ator não aceita o serviço.</b> <BR><BR> 1. Sistema notifica contratante que o serviço foi recuzado. <BR><BR> 2. Fim do Caso de Uso <BR><BR> <b> Passo 4: Contratante não realiza o pagamento. </b><BR><BR> 1. Sistema notifica que o pagamento não foi realizado a tempo e lista as possiveis medidas. <BR><BR> 2. Fim do Caso De Uso.
