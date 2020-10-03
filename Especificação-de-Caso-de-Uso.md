@@ -7,4 +7,4 @@
 | Requisitos: | Qualquer um pode se cadastrar |
 | Atores: | Contratante |
 | Pré-condições: | Estar na página inicial da plataforma |
-| Fluxo principal: | 1. Selecionar a opção de cadastrar-se. <br> 2. Preencher o formulário com e-mail, nome de usuário, senha e confirmação de senha. |
+| Fluxo principal: | 1. Selecionar a opção de cadastrar-se. <br> 2. Preencher o formulário com e-mail, nome, nome de usuário, senha, confirmação de senha, idade e telefone. <br> 3. Aceitar as Políticas de Uso. <br> 4. Confirmar o cadastro. <br> 5. Sistema o notifica que lhe foi enviado um e-mail para confirmar o cadastro.<br> 6. Confirmar o cadastro através do link no e-mail enviado.<br> 7. Sistema notifica a confirmação de criação de conta e o retorna para a pagina inicial.<br> 8. Fim do Caso de Uso | 
