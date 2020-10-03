@@ -1,1 +1,0 @@
-## Especificação de caso de uso
