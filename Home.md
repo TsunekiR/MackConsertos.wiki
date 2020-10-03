@@ -16,15 +16,6 @@ MackConsertos é uma plataforma feita para facilitar e agilizar o processo de co
 -Possibilidade de avaliar o profissional apos o serviço e de ver suas avaliações anteriores
 .<br>
 
-
-## Fluxo de Atividades
-
-<b>Solicitação de serviço</b><br>
-![](https://github.com/TsunekiR/MackConsertos/blob/master/Solicitar%20servico.png)
-
-<b>Cadastro</b><br>
-![](https://github.com/TsunekiR/MackConsertos/blob/master/Realizar%20cadastro.png)
-
 ## Integrantes
 
 ### Roberto Tsuneki
