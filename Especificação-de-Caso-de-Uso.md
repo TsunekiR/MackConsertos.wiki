@@ -8,3 +8,4 @@
 | Atores: | Contratante |
 | Pré-condições: | Estar na página inicial da plataforma |
 | Fluxo principal: | 1. Selecionar a opção de cadastrar-se. <br><br> 2. Preencher o formulário com e-mail, nome, nome de usuário, senha, confirmação de senha, idade e telefone assim como a confirmação de que aceita as Políticas de Uso. <br><br> 3. Confirmar o cadastro. <br><br> 4. Sistema o notifica que lhe foi enviado um e-mail para confirmar o cadastro.<br><br> 5. Confirmar o cadastro através do link no e-mail enviado.<br><br> 6. Sistema notifica a confirmação de criação de conta e o retorna para a pagina inicial.<br><br> 7. Fim do Caso de Uso | 
+| Fluxo secundário | <b>Passo 3: Cliente decide cancelar o cadastro.</b> <br><br> 1. Selecionar cancelar cadastro. <br><br> 2. Sistema notifica que o cadastro foi cancelado e o redireciona para a pagina inicial. <br><br> 3. Fim do Caso de Uso |
