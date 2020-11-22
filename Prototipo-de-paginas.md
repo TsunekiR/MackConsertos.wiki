@@ -1,1 +1,1 @@
-![](https://github.com/TsunekiR/MackConsertos/blob/master/Protótipo%20de%20Telas)
+![](https://github.com/TsunekiR/MackConsertos/blob/master/projeto%20de%20tela.png)
