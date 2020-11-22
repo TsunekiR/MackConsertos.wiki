@@ -4,3 +4,5 @@
 ![](https://github.com/TsunekiR/MackConsertos/blob/master/Cadastro.pdf)
 <h2> Aceitar Pedido </h2>
 ![](https://github.com/TsunekiR/MackConsertos/blob/master/AceitarPedido%20(2).pdf)
+
+![](https://github.com/TsunekiR/MackConsertos/blob/master/Classes.png)
