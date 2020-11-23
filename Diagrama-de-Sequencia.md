@@ -1,12 +1,12 @@
-<h2> Fazer pedido </h2>
+<h2> Fazer pedido inicial </h2>
 
-![](https://github.com/TsunekiR/MackConsertos/blob/master/FazerPedido.png)
-<h2> Cadastro </h2>
+![](https://github.com/TsunekiR/MackConsertos/blob/master/Diagrama%20de%20sequencia%20inicial.png)
+<h2> Criar Pedido </h2>
 
-![](https://github.com/TsunekiR/MackConsertos/blob/master/Cadastro.png)
+![](https://github.com/TsunekiR/MackConsertos/blob/master/Diagrama%20de%20sequencia%20Final.png)
+<h2> Aceitar Pedido inicial </h2>
+
+![](https://github.com/TsunekiR/MackConsertos/blob/master/Diagrama%20fazer%20pedido.jpg)
 <h2> Aceitar Pedido </h2>
 
-![](https://github.com/TsunekiR/MackConsertos/blob/master/AceitarPedido.png)
-<br><br><br>
-
-![](https://github.com/TsunekiR/MackConsertos/blob/master/Classes.png)
+![](https://github.com/TsunekiR/MackConsertos/blob/master/Diagrama%20de%20sequencia%20fazer%20pedido.jpg)
